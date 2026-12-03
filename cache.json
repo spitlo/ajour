@@ -6,6 +6,16 @@
       "siteUrl": "https://christianheilmann.com",
       "articles": [
         {
+          "id": "https://christianheilmann.com/2026/12/03/interesting-links-december-3/",
+          "author": "Chris Heilmann",
+          "description": "Some interesting links for today - Skydream making of and a file viewer in the browser.",
+          "link": "https://christianheilmann.com/2026/12/03/interesting-links-december-3/",
+          "publishedOn": "2026-12-02T10:30:00.000Z",
+          "wordCount": 196,
+          "title": "Interesting links December 03 - Paddington Marginton",
+          "imageUrl": "/media/marginton.jpg"
+        },
+        {
           "id": "https://christianheilmann.com/2026/12/02/interesting-links-december-2/",
           "author": "Chris Heilmann",
           "description": "Some interesting links for today - slopaganda, rotating sandwiches and CSS mixins",
@@ -114,16 +124,6 @@
           "wordCount": 3669,
           "title": "TLDRs newsletters are TLDR so I wrote a converter that gets all the important links",
           "imageUrl": null
-        },
-        {
-          "id": "https://christianheilmann.com/?p=10300",
-          "author": "Chris Heilmann",
-          "description": "When I got into machine learning it was all about making the world a better place. I worked for Microsoft and had access to projects and the smart people behind them that all were for the benefit of humans. Batch analysis of MRI scan data to allow doctors to detect cancer growths faster. Analysis of […]",
-          "link": "https://christianheilmann.com/2026/10/04/ai-needs-fewer-iron-men-and-more-smart-hulks/",
-          "publishedOn": "2026-10-04T10:45:36.000Z",
-          "wordCount": 4784,
-          "title": "AI needs fewer Iron Men and more Smart Hulks",
-          "imageUrl": null
         }
       ]
     },
@@ -221,6 +221,26 @@
       "feedUrl": "https://xkcd.com/atom.xml",
       "siteUrl": "https://xkcd.com/",
       "articles": [
+        {
+          "id": "https://store.xkcd.com/",
+          "author": null,
+          "description": "<a href=\"https://store.xkcd.com/\"><img src=\"https://imgs.xkcd.com/store_news/news_back.png\" srcset=\"https://imgs.xkcd.com/store_news/news_back_2x.png 2x\" alt=\"The xkcd store is back, with shirts, stickers, and posters for sale.\" title=\"xkcd store news\" /></ a>",
+          "link": "https://store.xkcd.com/",
+          "publishedOn": "2026-12-03T00:00:00.000Z",
+          "wordCount": 4354,
+          "title": "the xkcd store is back",
+          "imageUrl": null
+        },
+        {
+          "id": "https://xkcd.com/3332/",
+          "author": null,
+          "description": "<img src=\"https://imgs.xkcd.com/comics/dark_water.png\" title=\"The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that's water is much larger than the fraction of your body that's dark matter.\" alt=\"The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that's water is much larger than the fraction of your body that's dark matter.\" />",
+          "link": "https://xkcd.com/3332/",
+          "publishedOn": "2026-12-02T00:00:00.000Z",
+          "wordCount": 180,
+          "title": "Dark Water",
+          "imageUrl": "https://imgs.xkcd.com/comics/dark_water_2x.png"
+        },
         {
           "id": "https://xkcd.com/3331/",
           "author": null,
@@ -460,16 +480,6 @@
           "wordCount": 178,
           "title": "Juice",
           "imageUrl": "https://imgs.xkcd.com/comics/juice_2x.png"
-        },
-        {
-          "id": "https://xkcd.com/3307/",
-          "author": null,
-          "description": "<img src=\"https://imgs.xkcd.com/comics/spectrum_allocation.png\" title=\"Rumor has it that they're finally auctioning off the zeppelin navigation bands, but everyone is worried that the scary boat captains will express interest.\" alt=\"Rumor has it that they're finally auctioning off the zeppelin navigation bands, but everyone is worried that the scary boat captains will express interest.\" />",
-          "link": "https://xkcd.com/3307/",
-          "publishedOn": "2026-10-05T00:00:00.000Z",
-          "wordCount": 180,
-          "title": "Spectrum Allocation",
-          "imageUrl": "https://imgs.xkcd.com/comics/spectrum_allocation_2x.png"
         }
       ]
     },
@@ -885,6 +895,26 @@
       "siteUrl": "https://blog.mozilla.org/en/",
       "articles": [
         {
+          "id": "https://blog.mozilla.org/?p=89208",
+          "author": "Dennis Jackson and John Schanck",
+          "description": "Mozilla’s cryptography engineering team has been focused on preparing for cryptanalytic advances and for the post-quantum transition.  Based on recent news that the U.S. National Security Agency is advising an “immediate transition” to post-quantum cryptography following “recent discoveries that impact the security of some cryptographic systems currently in use”, we are accelerating our post-quantum deployment […]\nThe post Accelerating our post-quantum transition appeared first on The Mozilla Blog.",
+          "link": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
+          "publishedOn": "2026-12-03T14:48:08.000Z",
+          "wordCount": 1965,
+          "title": "Accelerating our post-quantum transition",
+          "imageUrl": "https://blog.mozilla.org/wp-content/blogs.dir/278/files/2026/12/Clouds_1920x1080-1080x720.jpeg"
+        },
+        {
+          "id": "tag:blog.mozilla.org,2026-12-01:firefox-posts-moved",
+          "author": null,
+          "description": "New posts about Firefox now publish on the Firefox blog at firefox.com. Mozilla news stays here, in this feed. To keep getting Firefox posts, subscribe to the new feed: firefox.com/blog/feed",
+          "link": "https://www.firefox.com/en-US/blog/",
+          "publishedOn": "2026-12-02T19:34:10.000Z",
+          "wordCount": 1050,
+          "title": "Firefox posts have moved to firefox.com",
+          "imageUrl": "https://www.firefox.com/media/img/firefox/flare/og.4d50d9b1674b.png"
+        },
+        {
           "id": "https://blog.mozilla.org/?p=89144",
           "author": "Mozilla",
           "description": "Your AI agent remembers things about you. It remembers tasks you asked it to do and things you prefer. Details that you mentioned once in a conversation are carried forward into the next one. That memory is what makes agents feel useful. It’s also what makes them consequential in a way that earlier software wasn’t. […]\nThe post Memory should be sovereign, and measurable appeared first on The Mozilla Blog.",
@@ -1125,6 +1155,16 @@
       "feedUrl": "https://pluralistic.net/feed/",
       "siteUrl": "https://pluralistic.net",
       "articles": [
+        {
+          "id": "https://pluralistic.net/?p=13613",
+          "author": "Cory Doctorow",
+          "description": "Today's links A year in illustration (2026 edition): Portrait of the artist as an old man. Hey look at this: Delights to delectate. Object permanence: Gene Wolfe x Pringles; US AG funds lurid anti-piracy ad; Only Twitter refuses to make a list of Muslims for Trump; Parliament exempts itself from Snooper's Charter; My 2025 book reviews. Upcoming appearances: Oxford, Santa Barbara, Montreal. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. A year in illustration (2026 edition) (permalink) Yesterday, I posted my regrets about how little reading I got done in 2026; today, though, I get to write about how happy I am that I spent so much of 2026 making collages to illustrate …",
+          "link": "https://pluralistic.net/2026/12/03/eating-the-elephant/",
+          "publishedOn": "2026-12-03T12:00:59.000Z",
+          "wordCount": 6475,
+          "title": "Pluralistic: A year in illustration (2026 edition) (03 Dec 2026)",
+          "imageUrl": null
+        },
         {
           "id": "https://pluralistic.net/?p=13606",
           "author": "Cory Doctorow",
@@ -1560,6 +1600,156 @@
       "feedUrl": "https://feeds.kottke.org/main",
       "siteUrl": "https://kottke.org/",
       "articles": [
+        {
+          "id": "https://kottke.org/26/12/0050101-they-are-dangerously-mist",
+          "author": null,
+          "description": "“After the midterms, many are saying the threat to democracy is over or never really existed. They are dangerously mistaken.” Yes, 10000% this. Anyone who actually thinks this should not really be listened to ever again, about anything!",
+          "link": "https://kottke.org/26/12/0050101-they-are-dangerously-mist",
+          "publishedOn": "2026-12-03T22:32:00.000Z",
+          "wordCount": 886,
+          "title": "“After the midterms, many are saying the threat to...",
+          "imageUrl": ""
+        },
+        {
+          "id": "https://kottke.org/26/12/0050103-mona-chalabi-has-been-nam",
+          "author": null,
+          "description": "Mona Chalabi has been named Public Artist in Residence for the NYC Mayor’s Office. “Zohran Mamdani is turning visual art and data journalism into official functions of the NYC Mayor’s Office.” This is such a smart move — Mamdani is doing all sorts of interesting things.",
+          "link": "https://kottke.org/26/12/0050103-mona-chalabi-has-been-nam",
+          "publishedOn": "2026-12-03T21:37:00.000Z",
+          "wordCount": 754,
+          "title": "Mona Chalabi has been named Public Artist in Residence...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50103-520dde7d.webp"
+        },
+        {
+          "id": "https://kottke.org/26/12/paper-trail",
+          "author": null,
+          "description": "This animated short film by Don Hertzfeldt (which you may know from World of Tomorrow) is just wonderful. I’m not going to tell you anything about it; do your soul a favor and set aside 15 minutes to watch it.\n\n \n\n        \n         \nTags: crying at work · Don Hertzfeldt",
+          "link": "https://kottke.org/26/12/paper-trail",
+          "publishedOn": "2026-12-03T20:21:00.000Z",
+          "wordCount": 693,
+          "title": "Paper Trail",
+          "imageUrl": ""
+        },
+        {
+          "id": "https://kottke.org/26/12/0050099-swayanta",
+          "author": null,
+          "description": "Swayanta is an astronomy simulator that runs entirely in your web browser. You can take a tour of the solar system or enter your birthday for a personalized trip (which I found quite moving, actually).",
+          "link": "https://kottke.org/26/12/0050099-swayanta",
+          "publishedOn": "2026-12-03T19:40:00.000Z",
+          "wordCount": 810,
+          "title": "Swayanta is an astronomy simulator that runs entirely in...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-preview-6f041179.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050098-dont-talk-about-politics-",
+          "author": null,
+          "description": "Don’t Talk About Politics: How to Change 21st-Century Minds by Sarah Stein Lubrano. “Democracy is dying because we are clinging to a dangerous and outdated myth: talking about politics can change people’s minds. It doesn’t.”",
+          "link": "https://kottke.org/26/12/0050098-dont-talk-about-politics-",
+          "publishedOn": "2026-12-03T18:33:00.000Z",
+          "wordCount": 670,
+          "title": "Don’t Talk About Politics: How to Change 21st-Century...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50098-3f30a53a.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050097-what-actually-changes-peo",
+          "author": null,
+          "description": "What Actually Changes People’s Minds About Politics. “You’re saying the way to change people’s minds is not to talk about politics, and we’re going to talk about what you mean by that.”",
+          "link": "https://kottke.org/26/12/0050097-what-actually-changes-peo",
+          "publishedOn": "2026-12-03T17:58:00.000Z",
+          "wordCount": 638,
+          "title": "What Actually Changes People’s Minds About Politics....",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50097-e42f4b41.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050056-consensus-without-power-h",
+          "author": null,
+          "description": "Consensus Without Power: How Sortition Could Break America’s Legislative Gridlock. Really interesting.",
+          "link": "https://kottke.org/26/12/0050056-consensus-without-power-h",
+          "publishedOn": "2026-12-03T17:16:00.000Z",
+          "wordCount": 634,
+          "title": "Consensus Without Power: How Sortition Could Break...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50056-5cdd45c2.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050100-this-doesnt-seem-good",
+          "author": null,
+          "description": "Well, this doesn’t seem good — I think we’re in a for a rough ride. Cloudflare’s CEO: “Yes, we were briefed on ​something. Yes, ​it’s a big ​deal. No, we can’t give you all the ​details yet. ‌But it ​is ​urgent to move encrypted systems to post-quantum…standards.”",
+          "link": "https://kottke.org/26/12/0050100-this-doesnt-seem-good",
+          "publishedOn": "2026-12-03T16:22:00.000Z",
+          "wordCount": 1871,
+          "title": "Well, this doesn’t seem good — I think we’re in a for a...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-preview-52fdb806.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050088-videos-of-people-with-mic",
+          "author": null,
+          "description": "“Why have our media diets become so dominated by videos of people with microphones sitting in armchairs explaining things to each other?”",
+          "link": "https://kottke.org/26/12/0050088-videos-of-people-with-mic",
+          "publishedOn": "2026-12-03T15:29:04.000Z",
+          "wordCount": 1627,
+          "title": "“Why have our media diets become so dominated by videos...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50088-9128b446.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050084-tiny-sfo",
+          "author": null,
+          "description": "Tiny SFO is a live, pixel-art model of San Francisco International Airport. You can see flights taking off, landing, and taxiing in real-time. Pretty cool.",
+          "link": "https://kottke.org/26/12/0050084-tiny-sfo",
+          "publishedOn": "2026-12-03T01:20:00.000Z",
+          "wordCount": 871,
+          "title": "Tiny SFO is a live, pixel-art model of San Francisco...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50084-e0791aaa.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050085-the-digicam",
+          "author": null,
+          "description": "The Digicam is an archive of almost 2500 vintage digital cameras and a collection of photos shot on them. “The way every kind of Polaroid film has its own tint, each of these cameras has its own colour, and it turns into a style.”",
+          "link": "https://kottke.org/26/12/0050085-the-digicam",
+          "publishedOn": "2026-12-02T23:36:00.000Z",
+          "wordCount": 1088,
+          "title": "The Digicam is an archive of almost 2500 vintage digital...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50085-23d0a5f2.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050093-this-game",
+          "author": null,
+          "description": "My kids introduced me to this game over the holiday break and I’ve been enjoying playing (but haven’t quite gotten the hang of it yet). You get 25 seconds to answer each question with the rarest possible answer.",
+          "link": "https://kottke.org/26/12/0050093-this-game",
+          "publishedOn": "2026-12-02T21:42:00.000Z",
+          "wordCount": 1893,
+          "title": "My kids introduced me to this game over the holiday break...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50093-2b5a88c8.png"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050086-manual-play",
+          "author": null,
+          "description": "Manual Play is an iOS RSS reader for streaming music. You can follow music blogs & sites and stream the music they writing about, right in the app.",
+          "link": "https://kottke.org/26/12/0050086-manual-play",
+          "publishedOn": "2026-12-02T20:58:00.000Z",
+          "wordCount": 752,
+          "title": "Manual Play is an iOS RSS reader for streaming music. You...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50086-5a716242.png"
+        },
+        {
+          "id": "https://kottke.org/26/12/historian-answers-questions-about-the-gilded-age",
+          "author": null,
+          "description": "For Wired, historian Carl Raymond answered a bunch of questions about the Gilded Age (historical period) and The Gilded Age (HBO series I love to watch). One of the questions was about the accuracy of the depiction of Black wealth in the series.\nOne of the most exciting and fascinating things to me about the HBO Gilded Age series is we actually see the storyline of Peggy Scott and her family. The show has been meticulous in actually presenting this story.\nSo in the first part of the 19th century, the Black population was much more integrated and it centered in lower Manhattan. By the end of the 19th century, the move was out to Brooklyn and the area around Fort Greene and other neighborhoods and communities of Brooklyn became areas of black wealth.\nScholarship in this really began around 2…",
+          "link": "https://kottke.org/26/12/historian-answers-questions-about-the-gilded-age",
+          "publishedOn": "2026-12-02T20:01:00.000Z",
+          "wordCount": 1142,
+          "title": "Historian Answers Questions About The Gilded Age",
+          "imageUrl": "https://i.ytimg.com/vi/maS8LHbWm4A/maxresdefault.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050066-as-a-teen-i-wrote-a-famou",
+          "author": null,
+          "description": "As A Teen, I Wrote A Famous Musician A Fan Letter. 23 Years After His Death, I Finally Got A Response. “It felt like his words were meant for me at age 40, not age 17.”",
+          "link": "https://kottke.org/26/12/0050066-as-a-teen-i-wrote-a-famou",
+          "publishedOn": "2026-12-02T19:14:00.000Z",
+          "wordCount": 758,
+          "title": "As A Teen, I Wrote A Famous Musician A Fan Letter. 23...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50066-94a3be76.jpg"
+        },
         {
           "id": "https://kottke.org/26/12/0050094-denied-entry-to-a-chicago",
           "author": null,
